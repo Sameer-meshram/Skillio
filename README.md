@@ -12,9 +12,13 @@ This project serves as a learning playground where each program targets one conc
 Through this project, I aim to:
 
 ✔ Understand Java syntax & program structure
+
 ✔ Improve logical thinking and coding patterns
+
 ✔ Practice loops, conditions, and operators
+
 ✔ Learn basic algorithmic problem solving
+
 ✔ Build confidence for interview preparation
 
 ⚙️ Technical Details
@@ -24,6 +28,7 @@ Java Version	Java 8+
 IDE	IntelliJ IDEA / Eclipse / VS Code
 Difficulty Level	Beginner
 Project Type	Fundamentals Practice
+
 🧠 Concepts Covered
 
 Variables & Data Types
@@ -57,6 +62,7 @@ Skillio/
 ├── AsciiValue.java      # ASCII value related program
 │
 └── README.md            # Documentation
+
 🚀 Getting Started
 1️⃣ Clone the Repository
 git clone https://github.com/your-username/skillio.git
