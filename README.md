@@ -49,19 +49,31 @@ Beginner Problem Solving
 
 📂 Project Structure
 Skillio/
+
 │
 ├── main.java            # Main practice file
+
 ├── 2.java               # Basic problem solution
+
 ├── 3.java               # Basic problem solution
+
 ├── 4.java               # Basic problem solution
+
 ├── 6.java               # Basic problem solution
+
 ├── 7.java               # Basic problem solution
+
 ├── 8.java               # Basic problem solution
+
 ├── 9.java               # Basic problem solution
+
 ├── 10.java              # Basic problem solution
+
 ├── AsciiValue.java      # ASCII value related program
+
 │
 └── README.md            # Documentation
+
 
 🚀 Getting Started
 1️⃣ Clone the Repository
@@ -81,17 +93,24 @@ java main
 
 Each Java file contains a single focused program that demonstrates a specific concept:
 
+
 Beginner logic problems
+
 
 Number-based programs
 
+
 ASCII value operations
+
 
 Basic input/output examples
 
+
 Core syntax practice
 
+
 This modular structure makes learning simple and step-by-step.
+
 
 🧩 Why This Project?
 
@@ -110,10 +129,15 @@ This repository helps in:
 After completing this project:
 
 ⬜ Object-Oriented Programming (OOP)
+
 ⬜ Data Structures in Java
+
 ⬜ Algorithms & Complexity
+
 ⬜ Mini Java Projects
+
 ⬜ Backend Development (Spring Boot)
+
 
 🤝 Contribution
 
